@@ -53,6 +53,7 @@ Labels: **Open source** (with licence) · **Source available** (code is public, 
 - [Amphetamine](https://apps.apple.com/us/app/amphetamine/id937984704) - Keeps your Mac and, optionally, its displays awake with a switch or automatic triggers. **Free**.
 - [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake) - Stops your Mac from sleeping with one click in the menu bar. **Open source** (MIT), **Free**.
 - [Lungo](https://apps.apple.com/us/app/lungo/id1263070803) - Stops your Mac from sleeping or dimming for as long as you choose. **Paid**.
+- [Mouse Jiggler for Mac](https://mousejigglermac.com/) - Keeps your Mac awake from the menu bar, with or without moving the cursor, on a schedule or until a set time. **Free + paid upgrade** (one-time PRO).
 - [AlDente](https://apphousekitchen.com/) - Sets a charge limit to help your MacBook battery last longer. **Free + paid upgrade** (AlDente Pro).
 
 ## Displays, camera and Bluetooth
