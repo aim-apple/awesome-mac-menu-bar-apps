@@ -10,6 +10,7 @@ Labels: **Open source** (with licence) · **Source available** (code is public, 
 - [System monitors](#system-monitors)
 - [Calendar, time and meetings](#calendar-time-and-meetings)
 - [Focus and notes](#focus-and-notes)
+-  [AI assistants](#ai-assistants)
 - [Clipboard](#clipboard)
 - [Keep awake and battery](#keep-awake-and-battery)
 - [Displays, camera and Bluetooth](#displays-camera-and-bluetooth)
@@ -43,7 +44,12 @@ Labels: **Open source** (with licence) · **Source available** (code is public, 
 - [One Thing](https://apps.apple.com/us/app/one-thing/id1604176982) - Puts your most important task or goal in the menu bar as a gentle reminder. **Free**.
 - [Tot](https://apps.apple.com/us/app/tot/id1491071483) - Seven colour-coded scratch notes in the menu bar, synced with iPhone, iPad and Apple Watch. **Free** on the Mac.
 
+## AI assistants
+
+- [Notchi](https://notch.website/?utm_source=awesome-mac-menu-bar-apps&utm_medium=listing&utm_campaign=evergreen) - Personal AI that lives in the Mac notch and menu bar; chats are stored on the Mac, no account needed, with managed models or bring your own key (inference runs online, not offline) and 58 connected apps. **Paid** ($19 one-time starting 2027, with a 7-day trial).
+
 ## Clipboard
+
 
 - [Maccy](https://github.com/p0deje/Maccy) - A lightweight clipboard history you can search from the keyboard. **Open source** (MIT), **Free**. Also on the [Mac App Store](https://apps.apple.com/us/app/maccy/id1527619437) (**Paid**).
 - [Clipy](https://github.com/Clipy/Clipy) - Clipboard history and reusable snippets. **Open source** (MIT), **Free**.
